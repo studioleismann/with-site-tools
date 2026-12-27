@@ -1,5 +1,17 @@
 # With Site Tools
 
+> [!IMPORTANT]
+> **With Site Tools is no longer maintained.** The last release was v0.2.0.
+>
+> **With Settings** is the successor for six features. It covers emoji assets,
+> PDF previews, Spacer margins, featured image fallbacks, Group links and
+> Post Terms links.
+>
+> Before deactivating this plugin, review the features enabled under
+> **Tools > Site Tools**. If your site includes With Settings, configure the
+> features you need under **Settings > With Settings**. Settings do not
+> transfer automatically.
+
 Reusable, opt-in site and Core block behavior for WordPress projects. The
 plugin is independent from any theme, and every feature remains disabled until
 an administrator enables it under **Tools > Site Tools**.
@@ -27,12 +39,6 @@ guides, technical reference, and background explanation:
 - [How-to guides](docs/README.md#how-to-guides)
 - [Feature and settings reference](docs/reference/features-and-settings.md)
 - [Architecture explanation](docs/explanation/architecture.md)
-
-## Updates
-
-Version 0.2.0 and newer receive stable releases through the standard WordPress
-Plugins screen. Release ZIPs are built and validated by GitHub Actions before
-publication.
 
 ## License
 
